@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --sidebar-width: 280px;
+        --sidebar-collapsed-width: 80px;
+    }
+}
+
+@layer components {
+    .glass {
+        @apply bg-white/70 dark:bg-gray-900/70 backdrop-blur-md border border-white/20 dark:border-gray-700/30;
+    }
+    
+    .sidebar-transition {
+        @apply transition-all duration-300 ease-in-out;
+    }
+
+    .nav-link-active {
+        @apply bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 font-semibold;
+    }
+    
+    .nav-link-hover {
+        @apply hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-200 transition-colors duration-200;
+    }
+}
+
